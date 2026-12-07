@@ -512,6 +512,87 @@
         padding: 150px 20px 28px;
       }
     }
+  /* ================= TELA CHEIA NO COMPUTADOR ================= */
+    @media (min-width: 900px) {
+      .page-shell {
+        max-width: 100%;
+        box-shadow: none;
+      }
+
+      .hero {
+        aspect-ratio: auto;
+        min-height: 82vh;
+        max-height: 820px;
+        background-position: center 18%;
+        padding: 60px 40px 56px;
+      }
+
+      .hero-content {
+        max-width: 680px;
+      }
+
+      .cards-section {
+        max-width: 1140px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        padding: 64px 32px 48px;
+        align-items: stretch;
+      }
+
+      .bio-card,
+      .bio-card--dark,
+      .bio-card--ebook,
+      .bio-card--linkedin {
+        grid-template-columns: 1fr;
+        grid-template-rows: 220px 1fr;
+        padding: 28px 24px;
+        gap: 18px;
+        align-items: start;
+      }
+
+      .bio-card--linkedin .card-text {
+        padding-bottom: 0;
+        align-self: start;
+      }
+
+      .card-media {
+        order: -1;
+        height: 220px;
+      }
+
+      .media-ebook,
+      .media-phone {
+        width: auto;
+        max-height: 225px;
+        margin: -16px 0 0 0;
+      }
+
+      .media-linkedin {
+        width: auto;
+        max-height: 215px;
+        margin: 0;
+        border-radius: 14px;
+      }
+
+      .about-section {
+        padding: 64px 40px 80px;
+      }
+
+      .about-text {
+        max-width: 760px;
+      }
+
+      .faq-wrapper {
+        padding: 120px 40px 44px;
+        background-position: center 22%;
+      }
+
+      .faq-inner {
+        max-width: 780px;
+      }
+    }
   </style>
 </head>
 <body>
