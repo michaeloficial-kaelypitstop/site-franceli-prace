@@ -519,16 +519,35 @@
         box-shadow: none;
       }
 
-      .hero {
+.hero {
         aspect-ratio: auto;
-        min-height: 82vh;
-        max-height: 820px;
-        background-position: center 18%;
-        padding: 60px 40px 56px;
+        min-height: 620px;
+        max-height: 760px;
+        background-color: #372823;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: right 12% center;
+        justify-content: center;
+        align-items: flex-start;
+        text-align: left;
+        padding: 60px 10%;
+      }
+
+      .hero::after {
+        background: linear-gradient(
+          to right,
+          #372823 42%,
+          rgba(55, 40, 35, 0.55) 56%,
+          rgba(55, 40, 35, 0) 72%
+        );
       }
 
       .hero-content {
-        max-width: 680px;
+        max-width: 500px;
+      }
+
+      .hero .social-row {
+        justify-content: flex-start;
       }
 
       .cards-section {
